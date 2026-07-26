@@ -1,0 +1,3 @@
+sample_id,modality,class_id,class_name,prep_batch_id,container_id,acquisition_block,repeat_id,concentration_1_mol_L,concentration_2_mol_L,raw_file_path,split
+C00_B01_V01_K01_R001,LIBS,0,NaCl,C00_B01,V01,K01,R001,0.20,0.00,raw/libs/C00_B01_V01_K01_R001.csv,train
+C00_B01_V01_K01_R001,Raman,0,NaCl,C00_B01,V01,K01,R001,0.20,0.00,raw/raman/C00_B01_V01_K01_R001.csv,train
